@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A missing address becomes a transit map to real places on the site.">
+  <title>Closed stop | Wayline</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <a class="wordmark" href="/" aria-label="Wayline home"><span class="brand-mark" aria-hidden="true">W</span><span>Wayline</span></a>
+      <p class="status">This address returns 404</p>
+      <a class="home-link" href="/">Return to home</a>
+    </header>
+
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title">This address<br>missed its stop.</h1>
+      </div>
+      <p class="explanation">The page is missing. Follow a live route, or go home.</p>
+    </section>
+
+    <section class="map-section" aria-label="Map of working destinations">
+      <div class="map-heading"><p>Last seen at <code id="lostPath">/unknown</code></p><p>Choose a working stop</p></div>
+      <svg class="route-map" viewBox="0 0 1120 370" role="img" aria-labelledby="mapTitle mapDescription" preserveAspectRatio="xMidYMid meet">
+        <title id="mapTitle">Wayline route map</title>
+        <desc id="mapDescription">The requested address branches away from an interchange and stops. Home, field notes, and the directory connect to real pages.</desc>
+        <path class="track track-main" d="M64 264H320L415 169H686L780 264H1050" />
+        <path class="track track-branch" d="M415 169V65H610" />
+        <path class="track track-lost" d="M686 169H820" />
+        <circle class="station-node" cx="64" cy="264" r="15" />
+        <a class="station" href="/" aria-label="Home, live destination"><circle cx="64" cy="264" r="31" /><text x="64" y="324">Home</text></a>
+        <circle class="station-node" cx="415" cy="169" r="15" />
+        <text class="transfer-label" x="415" y="222">Interchange</text>
+        <a class="station" href="/places.html" aria-label="Directory, live destination"><circle cx="610" cy="65" r="31" /><circle class="station-core" cx="610" cy="65" r="11" /><text x="610" y="122">Directory</text></a>
+        <a class="station" href="/journal.html" aria-label="Field notes, live destination"><circle cx="1050" cy="264" r="31" /><circle class="station-core" cx="1050" cy="264" r="11" /><text x="1050" y="324">Field notes</text></a>
+        <g class="closed-stop" aria-label="The requested page is not here">
+          <circle cx="820" cy="169" r="34" />
+          <path d="M808 157L832 181M832 157L808 181" />
+          <text x="820" y="227">No platform</text>
+        </g>
+        <text class="map-label" x="64" y="220">Start</text>
+        <text class="map-label" x="820" y="116">Your address</text>
+      </svg>
+    </section>
+
+    <section class="connections" aria-label="Other working destinations">
+      <a href="/places.html"><span>Directory</span><span>Browse every room</span><span class="route-number">A</span></a>
+      <a href="/journal.html"><span>Field notes</span><span>Read the latest entry</span><span class="route-number">B</span></a>
+      <a href="/about.html"><span>About</span><span>What Wayline is for</span><span class="route-number">C</span></a>
+    </section>
+
+    <form class="search" id="routeSearch" role="search">
+      <label for="query">Looking for a particular place?</label>
+      <div class="search-row"><input id="query" name="q" type="search" autocomplete="off" placeholder="Try “notes” or “directory”"><button type="submit">Find a route</button></div>
+      <p id="searchResult" aria-live="polite"></p>
+    </form>
+
+    <footer><span>Wayline / a map for wrong turns</span><span>404 / the stop is closed, the network is open</span></footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A missing address becomes a silent signal with a tuner for working pages.">
+  <title>Off air | Stillwave</title><link rel="stylesheet" href="/style.css">
+</head><body>
+  <main class="site">
+    <header class="masthead"><a href="/" class="wordmark">Stillwave</a><p class="http-status">The address returned 404</p><a href="/" class="home-link">Go to home</a></header>
+    <section class="hero" aria-labelledby="title">
+      <div class="message"><h1 id="title">This address<br>is off air.</h1><p>This page is missing. Tune to another channel, or go home.</p><a class="home-action" href="/">Connect to home</a></div>
+      <div class="signal-art" aria-label="A silent signal trace drawn from the address">
+        <svg id="waveform" viewBox="0 0 740 410" role="img" aria-labelledby="waveTitle waveDesc">
+          <title id="waveTitle">Signal from the missing address</title>
+          <desc id="waveDesc">A quiet trace whose shape changes with the requested URL.</desc>
+          <path class="scope-line" d="M0 205H740"/><path class="scope-line scope-grid" d="M92 0V410M277 0V410M462 0V410M647 0V410"/>
+          <path id="signalTrace" class="signal-trace" d=""/>
+          <circle class="lost-frequency" cx="647" cy="205" r="20"/>
+          <text class="wave-label" x="0" y="390">The address you tuned to</text>
+          <text class="wave-label" x="647" y="250" text-anchor="middle">404</text>
+        </svg>
+        <p class="source-line">Incoming path <code id="sourcePath">/missing/page</code></p>
+      </div>
+    </section>
+    <section class="tuner" aria-labelledby="tune-title">
+      <div class="tuner-heading"><h2 id="tune-title">Find another frequency.</h2><p>Choose a live page. The site stays quiet.</p></div>
+      <div class="tuner-control">
+        <label for="channel">Live destinations</label>
+        <input id="channel" type="range" min="0" max="3" step="1" value="0" aria-valuetext="Home">
+        <div class="channel-names" aria-hidden="true"><span>Home</span><span>Directory</span><span>Field notes</span><span>About</span></div>
+        <p class="tuned-line" id="tunedLine" aria-live="polite">Tuned to Home. The front door is open.</p>
+        <a class="connect-link" id="connectLink" href="/">Connect to Home</a>
+      </div>
+    </section>
+    <nav class="channel-list" aria-label="Working pages"><a href="/"><span>Home</span><span>The front door</span><b>01</b></a><a href="/places.html"><span>Directory</span><span>All live pages</span><b>02</b></a><a href="/journal.html"><span>Field notes</span><span>A note about lost routes</span><b>03</b></a><a href="/about.html"><span>About</span><span>What Stillwave is for</span><b>04</b></a></nav>
+    <footer><span>Stillwave / quiet by default</span><span>404 / no audio / no tracking</span></footer>
+  </main><script src="/app.js" defer></script>
+</body></html>

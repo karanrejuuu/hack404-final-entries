@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wayline turns a broken web address into a useful route map.">
+  <title>Wayline | The city of links</title><link rel="stylesheet" href="/style.css">
+</head>
+<body><main class="page">
+  <header class="masthead"><a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true">W</span><span>Wayline</span></a><p class="status">Every link has a way through</p><a class="home-link" href="/missing/stop/404">Test the map</a></header>
+  <section class="hero"><div class="hero-copy"><h1>Find the next<br>open station.</h1></div><p class="explanation">Wayline maps wrong turns to open pages. Test a closed stop.</p></section>
+  <section class="map-section" aria-label="Open destinations"><div class="map-heading"><p>Three places are open</p><p>Choose a stop</p></div>
+    <svg class="route-map" viewBox="0 0 1120 370" role="img" aria-labelledby="homeMapTitle homeMapDesc">
+      <title id="homeMapTitle">Wayline destinations</title><desc id="homeMapDesc">Three connected places: the home interchange, the directory, and field notes.</desc>
+      <path class="track track-main" d="M64 264H320L415 169H686L780 264H1050"/><path class="track track-branch" d="M415 169V65H610"/>
+      <a class="station" href="/" aria-label="Home"><circle cx="64" cy="264" r="31"/><circle class="station-core" cx="64" cy="264" r="11"/><text x="64" y="324">Home</text></a>
+      <a class="station" href="/places.html" aria-label="Directory"><circle cx="610" cy="65" r="31"/><circle class="station-core" cx="610" cy="65" r="11"/><text x="610" y="122">Directory</text></a>
+      <a class="station" href="/journal.html" aria-label="Field notes"><circle cx="1050" cy="264" r="31"/><circle class="station-core" cx="1050" cy="264" r="11"/><text x="1050" y="324">Field notes</text></a>
+      <circle class="station-node" cx="415" cy="169" r="15"/><text class="transfer-label" x="415" y="222">Interchange</text>
+    </svg>
+  </section>
+  <section class="connections"><a href="/places.html"><span>Directory</span><span>Browse every room</span><span class="route-number">A</span></a><a href="/journal.html"><span>Field notes</span><span>Read the latest entry</span><span class="route-number">B</span></a><a href="/about.html"><span>About</span><span>What Wayline is for</span><span class="route-number">C</span></a></section>
+  <form class="search" id="routeSearch" role="search"><label for="query">Looking for a particular place?</label><div class="search-row"><input id="query" name="q" type="search" autocomplete="off" placeholder="Try “notes” or “directory”"><button type="submit">Find a route</button></div><p id="searchResult" aria-live="polite"></p></form>
+  <footer><span>Wayline / a map for wrong turns</span><span><a href="/missing/stop/404">Open the 404 map</a></span></footer>
+</main><script src="/app.js" defer></script></body></html>

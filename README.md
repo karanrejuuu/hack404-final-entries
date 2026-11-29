@@ -1,23 +1,37 @@
-# Hack404: two final entries
+# Hack404: five 404 directions
 
-Two independent, original 404 experiences built from scratch after the official sprint kickoff. Each has its own directory, local server, README, and 404 routing behavior.
+Five independent, original 404 experiences built from scratch after the official sprint kickoff. Each has its own directory, local server or published preview, README, and real 404 routing behavior.
 
-## Submission pick: Pip's Lost & Found Office
+## First two concepts
+
+### Pip's Lost & Found Office
 
 **Live demo:** [pip-lost-found-office.localfrost16.chatgpt.site](https://pip-lost-found-office.localfrost16.chatgpt.site/)
 
-Pip is the recommended entry: its lost-object metaphor turns the missing URL into a small story, while search, real shelves, the note drawer, and a clear home link help visitors recover their task. The second build is a complete alternate direction if the team prefers the Old Computer world.
+Pip's lost-object metaphor turns the missing URL into a small story, while search, real shelves, the note drawer, and a clear home link help visitors recover their task.
 
 - `pip-office/` — Cute world. Pip turns a broken address into a small lost object, offers real mini-site destinations, remembers repeat visits, and keeps a private note drawer.
 - `url-seed/` — Old Computer world. The path grows a deterministic plant specimen, with a watering interaction, return-visit evolution, and hidden find. [Live demo](https://url-is-a-seed.localfrost16.chatgpt.site/)
 
+## Three new directions
+
+These are three more distinct visual and interaction concepts, informed by design studio research and visitor discussions. Each keeps the 404 status honest, makes the home route immediate, and connects the idea to useful destinations.
+
+| Concept | Live demo | Core idea |
+| --- | --- | --- |
+| [Detour Atlas](creative-explorations/detour-atlas/) | [Open Wayline](https://hack404-wayline-atlas.localfrost16.chatgpt.site/) | A transit map marks the failed address as a closed stop and connects to working pages. |
+| [Address Press](creative-explorations/address-press/) | [Open Address Press](https://hack404-address-press.localfrost16.chatgpt.site/) | Each missing URL generates a unique SVG poster the visitor can save. |
+| [Dead Air](creative-explorations/dead-air/) | [Open Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/) | A silent path-shaped signal can be retuned to a real destination. |
+
+Research notes, design principles, and the studio and Reddit references are in [`creative-explorations/design-research.md`](creative-explorations/design-research.md). The three concepts are ready to compare with the original pair before selecting a single submission.
+
 **Public source repository:** [github.com/karanrejuuu/hack404-final-entries](https://github.com/karanrejuuu/hack404-final-entries)
 
-See each entry README for run instructions and deployment notes. Both experiences are silent at rest and require no remote services or third-party assets.
+See each entry README for run instructions and deployment notes. The experiences are silent at rest and do not depend on remote services or third-party visual assets.
 
 ## AI disclosure
 
-AI assistance was used for research, ideation, copywriting, implementation, and review. All final source and visual design in these two entry folders were created during the Hack404 build window with AI assistance.
+AI assistance was used for research, ideation, copywriting, implementation, and review. All source and visual design in these five directions were created during the Hack404 build window with AI assistance.
 
 ## Research notes
 

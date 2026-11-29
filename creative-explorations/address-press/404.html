@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="This address is missing. Save a path-specific print or choose a working destination.">
+  <title>404, Address Press</title><link rel="stylesheet" href="/style.css">
+</head><body>
+  <main class="sheet">
+    <header class="masthead"><a href="/" class="wordmark">Address Press</a><span>This page returns 404</span><a href="/" class="home-link">Back to the front page</a></header>
+    <section class="hero" aria-labelledby="title">
+      <div class="story">
+        <h1 id="title">A missing page<br>made a mark.</h1>
+        <p>This address didn’t resolve. Keep its path as a one-off print.</p>
+        <button id="downloadPrint" type="button">Save this print</button>
+        <a class="quiet-link" href="/places.html">Look through the open pages</a>
+        <p class="address-line">The address you arrived with <code id="lostPath">/unknown</code></p>
+      </div>
+      <figure class="print-wrap">
+        <svg id="poster" class="poster" viewBox="0 0 640 800" role="img" aria-labelledby="posterTitle posterDesc" xmlns="http://www.w3.org/2000/svg">
+          <title id="posterTitle">A print made from the missing address</title>
+          <desc id="posterDesc">A unique arrangement of shapes and the missing URL. Save it as an SVG poster.</desc>
+          <rect class="poster-ground" width="640" height="800" />
+          <g id="posterArtwork" aria-hidden="true"></g>
+          <text class="poster-number" x="36" y="145">404</text>
+          <path class="poster-rule" d="M36 190H604" />
+          <text class="poster-caption" x="38" y="232">Address study</text>
+          <text id="posterPath" class="poster-path" x="38" y="274">/missing/page</text>
+          <text class="poster-footer" x="38" y="750">No page / one trace / Address Press</text>
+        </svg>
+        <figcaption>The print changes with the address. Save it as an SVG.</figcaption>
+      </figure>
+    </section>
+    <section class="rescue" aria-labelledby="rescue-title">
+      <div><h2 id="rescue-title">Find what you meant.</h2><p>Search the pages that are here, or head home.</p></div>
+      <form id="pageSearch" role="search"><label for="query">Page or topic</label><div class="search-row"><input id="query" type="search" autocomplete="off" placeholder="Try “archive” or “about”"><button type="submit">Search</button></div><p id="searchResult" aria-live="polite"></p></form>
+    </section>
+    <nav class="destinations" aria-label="Open pages"><a href="/"><span>Front page</span><span>Take the direct route home.</span></a><a href="/places.html"><span>Open pages</span><span>See the full address list.</span></a><a href="/about.html"><span>About the press</span><span>Why a wrong link became a print.</span></a></nav>
+    <footer><span>Address Press / 404 is a real response</span><span>No audio, tracking, or external assets</span></footer>
+  </main><script src="/app.js" defer></script>
+</body></html>
