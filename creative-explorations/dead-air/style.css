@@ -2,15 +2,15 @@
 /* critique: the path-driven waveform adds character; home is a one-click route at every viewport. */
 :root {
   color-scheme: dark;
-  --color-paper: oklch(19% 0.035 251);
-  --color-paper-2: oklch(25% 0.045 251);
-  --color-paper-3: oklch(30% 0.052 251);
-  --color-ink: oklch(94% 0.035 93);
-  --color-muted: oklch(78% 0.035 93);
-  --color-rule: oklch(42% 0.035 251);
-  --color-accent: oklch(77% 0.16 82);
-  --color-accent-ink: oklch(19% 0.035 251);
-  --color-focus: oklch(84% 0.16 82);
+  --color-paper: #12090c;
+  --color-paper-2: #25151a;
+  --color-paper-3: #321b22;
+  --color-ink: #f1e6d6;
+  --color-muted: #c8b6ad;
+  --color-rule: #644149;
+  --color-accent: #ff5c61;
+  --color-accent-ink: #12090c;
+  --color-focus: #9dff7a;
   --font-display: "Avenir Next", Avenir, system-ui, sans-serif;
   --font-body: "Avenir Next", Avenir, system-ui, sans-serif;
   --font-code: "SFMono-Regular", Consolas, monospace;
@@ -62,6 +62,7 @@ input[type="range"] { display: block; width: 100%; height: 2rem; margin: 0; acce
 .channel-names { display: flex; justify-content: space-between; gap: var(--space-1); font-size: 0.86rem; }
 .channel-names span { max-width: 8ch; }
 .tuned-line { min-height: 1.5em; margin: 1.1rem 0 0.4rem; color: var(--color-muted); }
+.transmission-secret { margin: 0.8rem 0; color: var(--color-focus); }
 .connect-link { display: inline-block; font-size: 1.2rem; font-weight: 750; text-underline-offset: 0.25em; }
 .channel-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--color-rule); }
 .channel-list a { display: grid; min-width: 0; grid-template-columns: 1fr auto; align-items: baseline; gap: 0.25rem 0.6rem; padding: var(--space-2); text-decoration: none; }

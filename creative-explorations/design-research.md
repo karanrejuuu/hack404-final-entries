@@ -16,23 +16,23 @@ These references are principles, not templates. No third-party assets, logos, co
 
 ## Three authored directions
 
-### Detour Atlas
+### Detour Atlas · Old Computer
 
 **Idea:** Make the site's information architecture a transit map. The missing URL is visibly a closed stop; the live routes are stations visitors can actually follow. This is the recovery-first route for a site with several meaningful destinations.
 
-**Look:** High-contrast civic wayfinding, a warm white field, near-black route ink, and a single signal orange. Strong type and one custom SVG map carry the page. The plotted path changes with the requested URL.
+**Look:** A phosphor-green routing terminal, CRT scan lines, monospace status readouts, and a custom plotted map. The plotted path changes with the requested URL. Activating the redacted stop reveals Dispatch 00, a note that routes to Home.
 
-### Address Press
+### Address Press · Cute
 
 **Idea:** Print the broken address as a one-off visitor-made poster. The souvenir is optional and sits beside useful navigation, so the page gives the mistake a form without making the visitor earn a way home.
 
-**Look:** Full-bleed lapis, bright vermilion and sulfur, oversized compact typography, and a path-specific SVG composition. The visitor can save the exact SVG they see.
+**Look:** A joyful print shop in lapis, bright vermilion and sulfur, oversized compact typography, and a path-specific SVG composition. The visitor can save the exact SVG they see. Activating the 404 print number reveals the tiny ink imp's mark.
 
-### Dead Air
+### Dead Air · Haunted
 
 **Idea:** Treat the missing page as a broadcast on an empty frequency. A silent signal trace visualizes the URL; a keyboard-operable tuner selects a real destination and connects there.
 
-**Look:** Mineral blue-black, signal amber and pale citron. A custom waveform and one oversized rotary scale make a radio grammar without imitating a hardware panel. There is no autoplay audio.
+**Look:** Blackout cabinet, bone station lettering, recording red, and phosphor green from the brief's haunted palette. A custom waveform and oversized tuning scale make a radio grammar without imitating a hardware panel. There is no autoplay audio. Tuning to About and returning to Home reveals the night operator's last broadcast.
 
 ## Material and audience
 

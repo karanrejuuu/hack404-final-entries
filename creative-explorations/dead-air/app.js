@@ -1,4 +1,5 @@
-const currentPath = decodeURIComponent(window.location.pathname || "/");
+let currentPath = window.location.pathname || "/";
+try { currentPath = decodeURIComponent(currentPath); } catch { /* Keep malformed escapes visible as entered. */ }
 const sourcePath = document.querySelector("#sourcePath");
 if (sourcePath) sourcePath.textContent = currentPath;
 
@@ -35,4 +36,18 @@ function tune() {
   connect.href = channel.href;
   connect.textContent = `Connect to ${channel.name}`;
 }
-if (slider) { slider.addEventListener("input", tune); tune(); }
+if (slider) {
+  let heardAbout = false;
+  const secret = document.querySelector("#transmissionSecret");
+  slider.addEventListener("input", () => {
+    const index = Number(slider.value);
+    if (index === 3) heardAbout = true;
+    if (index === 0 && heardAbout && secret) {
+      secret.hidden = false;
+      secret.textContent = "Last broadcast: the directory light is still on. You can always find your way home.";
+      heardAbout = false;
+    }
+    tune();
+  });
+  tune();
+}

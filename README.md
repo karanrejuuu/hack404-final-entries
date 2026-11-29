@@ -19,9 +19,9 @@ These are three more distinct visual and interaction concepts, informed by desig
 
 | Concept | Live demo | Core idea |
 | --- | --- | --- |
-| [Detour Atlas](creative-explorations/detour-atlas/) | [Open Wayline](https://hack404-wayline-atlas.localfrost16.chatgpt.site/) | A transit map marks the failed address as a closed stop and connects to working pages. |
-| [Address Press](creative-explorations/address-press/) | [Open Address Press](https://hack404-address-press.localfrost16.chatgpt.site/) | Each missing URL generates a unique SVG poster the visitor can save. |
-| [Dead Air](creative-explorations/dead-air/) | [Open Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/) | A silent path-shaped signal can be retuned to a real destination. |
+| [Detour Atlas · Old Computer](creative-explorations/detour-atlas/) | [Open Wayline](https://hack404-wayline-atlas.localfrost16.chatgpt.site/) | A phosphor-green routing terminal plots the broken path and hides a dispatch in its closed stop. |
+| [Address Press · Cute](creative-explorations/address-press/) | [Open Address Press](https://hack404-address-press.localfrost16.chatgpt.site/) | Each missing URL generates a saveable print with a tiny printer's mark to discover. |
+| [Dead Air · Haunted](creative-explorations/dead-air/) | [Open Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/) | A silent, path-shaped last broadcast can be retuned; a hidden message waits at the end. |
 
 Research notes, design principles, and the studio and Reddit references are in [`creative-explorations/design-research.md`](creative-explorations/design-research.md). The three concepts are ready to compare with the original pair before selecting a single submission.
 

@@ -6,7 +6,7 @@ const types = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=
 const aliases = { "/": "/index.html", "/places": "/places.html", "/journal": "/journal.html", "/about": "/about.html" };
 http.createServer((request, response) => {
   let pathname;
-  try { pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname); } catch { pathname = "/"; }
+  try { pathname = decodeURIComponent(new URL(request.url, "http://localhost").pathname); } catch { pathname = "/__invalid_encoded_path__"; }
   pathname = aliases[pathname] || pathname;
   const requested = path.resolve(root, `.${pathname}`);
   if (!requested.startsWith(`${root}${path.sep}`) && requested !== root) { response.writeHead(400).end("Bad request"); return; }

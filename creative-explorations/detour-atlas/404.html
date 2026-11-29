@@ -36,7 +36,7 @@
         <text class="transfer-label" x="415" y="222">Interchange</text>
         <a class="station" href="/places.html" aria-label="Directory, live destination"><circle cx="610" cy="65" r="31" /><circle class="station-core" cx="610" cy="65" r="11" /><text x="610" y="122">Directory</text></a>
         <a class="station" href="/journal.html" aria-label="Field notes, live destination"><circle cx="1050" cy="264" r="31" /><circle class="station-core" cx="1050" cy="264" r="11" /><text x="1050" y="324">Field notes</text></a>
-        <g class="closed-stop" aria-label="The requested page is not here">
+        <g class="closed-stop" id="closedStop" role="button" tabindex="0" aria-label="Inspect the closed stop">
           <circle cx="820" cy="169" r="34" />
           <path d="M808 157L832 181M832 157L808 181" />
           <text x="820" y="227">No platform</text>
@@ -44,6 +44,7 @@
         <text class="map-label" x="64" y="220">Start</text>
         <text class="map-label" x="820" y="116">Your address</text>
       </svg>
+      <p class="station-secret" id="stationSecret" aria-live="polite"></p>
     </section>
 
     <section class="connections" aria-label="Other working destinations">

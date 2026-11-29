@@ -20,13 +20,15 @@
           <desc id="posterDesc">A unique arrangement of shapes and the missing URL. Save it as an SVG poster.</desc>
           <rect class="poster-ground" width="640" height="800" />
           <g id="posterArtwork" aria-hidden="true"></g>
-          <text class="poster-number" x="36" y="145">404</text>
+          <text class="poster-number" x="36" y="145" role="button" tabindex="0" aria-label="Inspect the 404 printmaker's mark">404</text>
           <path class="poster-rule" d="M36 190H604" />
           <text class="poster-caption" x="38" y="232">Address study</text>
           <text id="posterPath" class="poster-path" x="38" y="274">/missing/page</text>
+          <g id="imprintPal" style="display:none" aria-hidden="true"><circle class="poster-shape-alt" cx="542" cy="314" r="38"/><circle class="poster-shape-ink" cx="530" cy="306" r="4"/><circle class="poster-shape-ink" cx="553" cy="306" r="4"/><path class="poster-rule" d="M532 323Q542 332 553 322" fill="none" stroke-width="4"/><path class="poster-shape-ink" d="M570 278l5-12 5 12 12 5-12 5-5 12-5-12-12-5z"/></g>
           <text class="poster-footer" x="38" y="750">No page / one trace / Address Press</text>
         </svg>
         <figcaption>The print changes with the address. Save it as an SVG.</figcaption>
+        <p id="imprintNote" aria-live="polite"></p>
       </figure>
     </section>
     <section class="rescue" aria-labelledby="rescue-title">

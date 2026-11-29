@@ -1,5 +1,6 @@
 const svgNS = "http://www.w3.org/2000/svg";
-const requestedPath = decodeURIComponent(window.location.pathname || "/");
+let requestedPath = window.location.pathname || "/";
+try { requestedPath = decodeURIComponent(requestedPath); } catch { /* Keep malformed escapes visible as entered. */ }
 const lostPath = document.querySelector("#lostPath");
 const posterPath = document.querySelector("#posterPath");
 if (lostPath) lostPath.textContent = requestedPath;
@@ -36,6 +37,21 @@ if (artwork) {
   trace.setAttribute("class", "poster-line");
   trace.setAttribute("d", values.map((y, index) => `${index ? "L" : "M"} ${38 + index * 50} ${y}`).join(" "));
   artwork.append(trace);
+}
+
+const printNumber = document.querySelector(".poster-number");
+const imprintPal = document.querySelector("#imprintPal");
+const imprintNote = document.querySelector("#imprintNote");
+if (printNumber && imprintPal && imprintNote) {
+  const revealPrinter = () => {
+    imprintPal.style.display = "block";
+    imprintNote.textContent = "A tiny ink imp signed this misprint. It says: keep the good mistakes.";
+    printNumber.setAttribute("aria-label", "Printmaker's mark revealed: keep the good mistakes");
+  };
+  printNumber.addEventListener("click", revealPrinter);
+  printNumber.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); revealPrinter(); }
+  });
 }
 
 const searchForm = document.querySelector("#pageSearch");

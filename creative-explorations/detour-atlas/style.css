@@ -1,17 +1,18 @@
-/* Hallmark · v2.0.0 · theme: custom · idea: "A closed station reconnects a lost visitor to real destinations." · vibe: "civic, exact, legible, kinetic, bright" */
-/* critique: the route diagram carries the signature; all onward destinations remain direct links. */
+/* Hallmark · v2.0.0 · theme: custom · idea: "A forgotten routing terminal maps the last train to live pages." · vibe: "phosphor, precise, eerie, legible, useful" */
+/* critique: a plotted route and a secret dispatch reward exploration; home stays one click away. */
 :root {
-  color-scheme: light;
-  --color-paper: oklch(97% 0.012 94);
-  --color-paper-2: oklch(92% 0.018 94);
-  --color-ink: oklch(22% 0.025 254);
-  --color-muted: oklch(44% 0.03 254);
-  --color-rule: oklch(78% 0.025 254);
-  --color-accent: oklch(62% 0.19 36);
-  --color-accent-ink: oklch(18% 0.025 254);
-  --color-focus: oklch(52% 0.20 36);
-  --font-display: "Arial Narrow", "Franklin Gothic Medium", system-ui, sans-serif;
-  --font-body: "Avenir Next", Avenir, system-ui, sans-serif;
+  color-scheme: dark;
+  --color-paper: oklch(17% 0.045 151);
+  --color-paper-2: oklch(23% 0.052 151);
+  --color-ink: oklch(91% 0.09 146);
+  --color-muted: oklch(76% 0.065 146);
+  --color-rule: oklch(39% 0.05 151);
+  --color-accent: oklch(82% 0.18 116);
+  --color-accent-ink: oklch(17% 0.045 151);
+  --color-focus: oklch(88% 0.18 116);
+  --color-scan: rgb(147 255 138 / 0.025);
+  --font-display: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-body: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --font-code: "SFMono-Regular", Consolas, monospace;
   --space-1: 0.5rem;
   --space-2: 1rem;
@@ -26,7 +27,7 @@
 
 * { box-sizing: border-box; }
 html, body { margin: 0; min-width: 320px; overflow-x: clip; }
-body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; }
+body { background: var(--color-paper); background-image: linear-gradient(var(--color-scan) 1px, transparent 1px); background-size: 100% 4px; color: var(--color-ink); font-family: var(--font-body); font-size: 1rem; line-height: 1.55; }
 a { color: inherit; }
 a:hover { text-decoration-thickness: 0.14em; text-underline-offset: 0.2em; }
 a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 4px; }
@@ -45,7 +46,7 @@ code { font-family: var(--font-code); }
 .status { margin: 0; }
 .home-link { font-weight: 700; text-decoration-thickness: 2px; text-underline-offset: 0.25em; }
 .hero { display: grid; grid-template-columns: 1.2fr 0.8fr; align-items: end; gap: var(--space-5); padding-block: 3.5rem 1.8rem; }
-h1 { font-family: var(--font-display); font-size: clamp(3.2rem, 7.1vw, 6.7rem); font-weight: 800; line-height: 0.96; letter-spacing: -0.045em; max-width: 13ch; min-width: 0; overflow-wrap: break-word; text-wrap: balance; margin: 0; }
+h1 { font-family: var(--font-display); font-size: clamp(2.8rem, 5.2vw, 5rem); font-weight: 800; line-height: 0.98; letter-spacing: -0.045em; max-width: 18ch; min-width: 0; overflow-wrap: break-word; text-wrap: balance; margin: 0; }
 .explanation { max-width: 30ch; margin: 0 0 0.35rem; font-size: clamp(1.15rem, 1.7vw, 1.45rem); line-height: 1.35; }
 .map-section { border-block: 1px solid var(--color-rule); padding-block: var(--space-md) var(--space-sm); }
 .map-heading { display: flex; justify-content: space-between; gap: var(--space-2); }
@@ -63,9 +64,11 @@ h1 { font-family: var(--font-display); font-size: clamp(3.2rem, 7.1vw, 6.7rem); 
 .station:hover circle, .station:focus-visible circle { fill: var(--color-accent); }
 .station text, .closed-stop text { fill: currentColor; text-anchor: middle; font: 700 18px var(--font-body); }
 .map-label, .transfer-label { fill: var(--color-muted); text-anchor: middle; }
-.closed-stop { color: var(--color-accent-ink); }
+.closed-stop { color: var(--color-accent-ink); cursor: pointer; }
 .closed-stop circle { fill: var(--color-accent); }
 .closed-stop path { stroke: var(--color-accent-ink); stroke-width: 5; }
+.closed-stop:focus-visible circle { stroke: var(--color-ink); stroke-width: 5; }
+.station-secret { min-height: 1.5em; margin: 0.25rem 0 0; color: var(--color-accent); font-size: 0.9rem; }
 .connections { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .connections a { min-width: 0; display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: var(--space-2); padding: var(--space-md) var(--space-2); border-bottom: 1px solid var(--color-rule); text-decoration: none; }
 .connections a + a { border-left: 1px solid var(--color-rule); }
@@ -86,7 +89,7 @@ html { scrollbar-color: var(--color-ink) var(--color-paper-2); }
   .masthead { min-height: 4.5rem; flex-wrap: wrap; }
   .status { display: none; }
   .hero { grid-template-columns: 1fr; gap: var(--space-md); padding-block: var(--space-4) var(--space-md); }
-  h1 { font-size: clamp(3rem, 12vw, 5.2rem); }
+  h1 { font-size: clamp(2rem, 9.2vw, 3.8rem); }
   .explanation { max-width: 42ch; }
   .map-heading { font-size: 0.73rem; }
   .route-map { min-height: 12rem; }

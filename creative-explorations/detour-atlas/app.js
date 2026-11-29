@@ -1,5 +1,20 @@
 const pathView = document.querySelector("#lostPath");
-if (pathView) pathView.textContent = decodeURIComponent(window.location.pathname);
+let requestedPath = window.location.pathname;
+try { requestedPath = decodeURIComponent(requestedPath); } catch { /* Keep malformed escapes visible as entered. */ }
+if (pathView) pathView.textContent = requestedPath;
+
+const closedStop = document.querySelector("#closedStop");
+const stationSecret = document.querySelector("#stationSecret");
+if (closedStop && stationSecret) {
+  const revealDispatch = () => {
+    stationSecret.textContent = "Dispatch 00: A train passed here after the station closed. Its last stop was Home.";
+    closedStop.setAttribute("aria-label", "Dispatch found: the last train's stop was Home");
+  };
+  closedStop.addEventListener("click", revealDispatch);
+  closedStop.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") { event.preventDefault(); revealDispatch(); }
+  });
+}
 
 const destinations = [
   { words: ["home", "start", "main"], label: "Home", href: "/", detail: "Return to the main interchange." },
