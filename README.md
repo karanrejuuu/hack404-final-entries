@@ -10,3 +10,9 @@ See each entry README for run instructions and deployment notes. Both experience
 ## AI disclosure
 
 AI assistance was used for research, ideation, copywriting, implementation, and review. All final source and visual design in these two entry folders were created during the Hack404 build window with AI assistance.
+
+## Research notes
+
+The official brief requires a chosen world, a real 404 for shallow and nested paths, a safe hidden interaction, a working escape route, silent-at-rest behavior, reduced-motion support, and honest AI and asset disclosure: [Hack404 official problem statement](https://hax.baby/hack404/problem).
+
+Reddit discussions informed the interaction choices. People describe 404s as frustrating when the page gives no route back or useful search, while they respond well to distinctive content when the core task stays clear ([r/webdev discussion](https://www.reddit.com/r/webdev/comments/kbtlf4/should_we_care_about_the_uiux_of_our_404_pages/)). Another discussion warns that elaborate error pages can feel chaotic or insulting when someone only wants to recover their task ([r/ClaudeDesign discussion](https://www.reddit.com/r/ClaudeDesign/comments/1xl5u28/i_made_404_pages_that_dont_suck/)). That led to visible home links, real destination pages in Pip’s mini-site, and short opt-in interactions in both builds.
