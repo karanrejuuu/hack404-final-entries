@@ -1,7 +1,0 @@
-{
-  "name": "hack404-repair-window",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Amber-lit old computer recovery window for Hack404",
-  "scripts": { "start": "node server.js" }
-}

@@ -2,8 +2,6 @@
 
 These are separate experiments built after the first two entries. Each has its own visual language and a useful action that remains available without engaging with the concept.
 
-Repair Window is a fourth Old Computer variation: an amber recovery dialog checks a directory and reconnects visitors with surviving pages. See [its live demo](https://hack404-repair-window.localfrost16.chatgpt.site/) and [source](./repair-window/).
-
 | Direction / world | What the visitor gets | Signature interaction |
 | --- | --- | --- |
 | [Detour Atlas](./detour-atlas/) · Old Computer | A broken route becomes a forgotten terminal's closed stop with real onward connections. | Follow the line, search destinations, or inspect the stop for a hidden dispatch. |
