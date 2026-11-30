@@ -1,4 +1,4 @@
-# Hack404: five 404 directions
+# Hack404: six 404 directions
 
 Five independent, original 404 experiences built from scratch after the official sprint kickoff. Each has its own directory, local server or published preview, README, and real 404 routing behavior.
 
@@ -25,6 +25,12 @@ These are three more distinct visual and interaction concepts, informed by desig
 
 Research notes, design principles, and the studio and Reddit references are in [`creative-explorations/design-research.md`](creative-explorations/design-research.md).
 
+## Another submission candidate
+
+### Repair Window — Insert Disk · Old Computer
+
+An amber recovery dialog checks a recovered directory, then reconnects visitors with four small, working pages. Arrow keys, touch, or a click can browse the files; a handwritten note waits in the disk sleeve. The source and run instructions are in [`creative-explorations/repair-window/`](creative-explorations/repair-window/).
+
 **Selected direction: Dead Air / Stillwave · Haunted.** This is the chosen submission direction: tune the silent last broadcast to reach a working page, then discover the night operator's final message. The live site is [Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/).
 
 **Public source repository:** [github.com/karanrejuuu/hack404-final-entries](https://github.com/karanrejuuu/hack404-final-entries)
@@ -33,7 +39,7 @@ See each entry README for run instructions and deployment notes. The experiences
 
 ## AI disclosure
 
-OpenAI Codex assisted with research, concept development, copywriting, implementation, and QA for the selected Stillwave entry. Add any other AI tools used by the team before submission.
+OpenAI Codex assisted with research, concept development, copywriting, implementation, and QA for Stillwave and Repair Window. Add any other AI tools used by the team before submission.
 
 ## Research notes
 
