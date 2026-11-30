@@ -23,7 +23,9 @@ These are three more distinct visual and interaction concepts, informed by desig
 | [Address Press · Cute](creative-explorations/address-press/) | [Open Address Press](https://hack404-address-press.localfrost16.chatgpt.site/) | Each missing URL generates a saveable print with a tiny printer's mark to discover. |
 | [Dead Air · Haunted](creative-explorations/dead-air/) | [Open Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/) | A silent, path-shaped last broadcast can be retuned; a hidden message waits at the end. |
 
-Research notes, design principles, and the studio and Reddit references are in [`creative-explorations/design-research.md`](creative-explorations/design-research.md). The three concepts are ready to compare with the original pair before selecting a single submission.
+Research notes, design principles, and the studio and Reddit references are in [`creative-explorations/design-research.md`](creative-explorations/design-research.md).
+
+**Selected direction: Dead Air / Stillwave · Haunted.** This is the chosen submission direction: tune the silent last broadcast to reach a working page, then discover the night operator's final message. The live site is [Stillwave](https://hack404-stillwave.localfrost16.chatgpt.site/).
 
 **Public source repository:** [github.com/karanrejuuu/hack404-final-entries](https://github.com/karanrejuuu/hack404-final-entries)
 
@@ -31,7 +33,7 @@ See each entry README for run instructions and deployment notes. The experiences
 
 ## AI disclosure
 
-AI assistance was used for research, ideation, copywriting, implementation, and review. All source and visual design in these five directions were created during the Hack404 build window with AI assistance.
+OpenAI Codex assisted with research, concept development, copywriting, implementation, and QA for the selected Stillwave entry. Add any other AI tools used by the team before submission.
 
 ## Research notes
 

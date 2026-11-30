@@ -2,7 +2,7 @@
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A missing address becomes a silent signal with a tuner for working pages.">
-  <title>Off air | Stillwave</title><link rel="stylesheet" href="/style.css">
+  <title>Off air | Stillwave</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 </head><body>
   <main class="site">
     <header class="masthead"><a href="/" class="wordmark">Stillwave</a><p class="http-status">The address returned 404</p><a href="/" class="home-link">Go to home</a></header>
@@ -27,9 +27,16 @@
         <label for="channel">Live destinations</label>
         <input id="channel" type="range" min="0" max="3" step="1" value="0" aria-valuetext="Home">
         <div class="channel-names" aria-hidden="true"><span>Home</span><span>Directory</span><span>Field notes</span><span>About</span></div>
+        <div class="station-presets" role="group" aria-label="Tune to a destination">
+          <button type="button" data-channel="0" aria-pressed="true"><span>88.4</span> Home</button>
+          <button type="button" data-channel="1" aria-pressed="false"><span>91.7</span> Directory</button>
+          <button type="button" data-channel="2" aria-pressed="false"><span>96.2</span> Field notes</button>
+          <button type="button" data-channel="3" aria-pressed="false"><span>104.4</span> About</button>
+        </div>
+        <div class="signal-meter" role="img" aria-label="Signal strength: 3 of 5"><span class="meter-label">Signal strength</span><div class="meter-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span class="sr-only" id="signalStrength">3 of 5</span></div>
         <p class="tuned-line" id="tunedLine" aria-live="polite">Tuned to Home. The front door is open.</p>
         <p class="transmission-secret" id="transmissionSecret" hidden aria-live="polite"></p>
-        <a class="connect-link" id="connectLink" href="/">Connect to Home</a>
+        <div class="tuner-actions"><a class="connect-link" id="connectLink" href="/">Connect to Home</a><button class="scan-button" id="scanButton" type="button" aria-pressed="false">Scan the band <span aria-hidden="true">↗</span></button></div>
       </div>
     </section>
     <nav class="channel-list" aria-label="Working pages"><a href="/"><span>Home</span><span>The front door</span><b>01</b></a><a href="/places.html"><span>Directory</span><span>All live pages</span><b>02</b></a><a href="/journal.html"><span>Field notes</span><span>A note about lost routes</span><b>03</b></a><a href="/about.html"><span>About</span><span>What Stillwave is for</span><b>04</b></a></nav>
