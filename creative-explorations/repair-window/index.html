@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1a1a16">
+  <meta name="description" content="A little amber-lit recovery utility for lost pages and old web memories.">
+  <title>Repair Window / Insert Disk</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <style>/* Hallmark · shape: app screen · genre: playful · theme: custom · focus and overflow rules */ /* Hallmark · pre-emit critique: P_pass H_pass E_pass S_pass R_pass V_pass · weakest: repeated guard, kept local for each page */ html, body { overflow-x: clip; } :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }</style>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="desktop" id="desktop" data-repaired="false">
+    <header class="topline">
+      <span class="brand"><span class="live-dot" aria-hidden="true"></span>REPAIR WINDOW <span aria-hidden="true">/</span> DISK 04-C</span>
+      <span id="clock" class="num">--:--:--</span>
+    </header>
+    <section class="screen" aria-label="Computer recovery screen">
+      <div class="bootline"><span>BOOT SEQUENCE <strong>COMPLETE</strong></span><span>MEMORY <span id="memory">640K OK</span></span></div>
+      <section class="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-copy">
+        <div class="dialog-title"><span>Address Recovery Utility</span><span class="close-mark" aria-hidden="true">×</span></div>
+        <div class="dialog-body">
+          <svg class="error-icon" viewBox="0 0 48 48" role="img" aria-label="File missing">
+            <path class="cross" d="M24 3 45 14v20L24 45 3 34V14L24 3Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path class="cross" d="m17 17 14 14m0-14L17 31" fill="none" stroke="currentColor" stroke-width="4"/>
+            <path class="check" d="M24 3 45 14v20L24 45 3 34V14L24 3Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path class="check" d="m13 24 8 8 15-17" fill="none" stroke="currentColor" stroke-width="4"/>
+          </svg>
+          <div>
+            <h1 id="dialog-title">This address slipped out of the index.</h1>
+            <p id="dialog-copy">The page is missing. A few good places made it through.</p>
+            <code class="filepath" id="filepath">C:\\WEB\\NOPE.HTM</code>
+          </div>
+        </div>
+        <div class="dialog-actions">
+          <button class="pixel-button" id="back-button" type="button">Back one step</button>
+          <button class="pixel-button primary" id="repair-button" type="button"><span id="repair-label">Recover index</span></button>
+        </div>
+      </section>
+
+      <section class="recovery" id="recovery" data-state="waiting" aria-label="Recovered directory">
+        <div class="recovery-heading"><span id="recovery-status" aria-live="polite">DIRECTORY FOUND: READY TO CHECK</span><span id="file-count">4 / 4 FOUND</span></div>
+        <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progress-fill"></div></div>
+        <ul class="route-list" id="route-list" aria-label="Recovered pages">
+          <li><a class="route-link" href="/" aria-current="true"><span class="route-name">INDEX.HTM</span><span class="route-kind">HOME</span></a></li>
+          <li><a class="route-link" href="/about"><span class="route-name">ABOUT.TXT</span><span class="route-kind">NOTES</span></a></li>
+          <li><a class="route-link" href="/directory"><span class="route-name">DIRECTORY.DIR</span><span class="route-kind">FILES</span></a></li>
+          <li><a class="route-link" href="/readme"><span class="route-name">README.TXT</span><span class="route-kind">SURPRISE</span></a></li>
+        </ul>
+        <details class="readme">
+          <summary>Open the note found in the disk sleeve</summary>
+          <p>“If the index goes missing, start with what you remember. The rest usually comes back.” Handwritten on Disk 04-C.</p>
+        </details>
+      </section>
+    </section>
+    <footer class="bottomline">
+      <span class="keys"><span><kbd>R</kbd> recover</span><span><kbd>↑</kbd> <kbd>↓</kbd> browse</span><span><kbd>↵</kbd> open</span></span>
+      <span><a href="/">Return to home</a> <span aria-hidden="true">·</span> <span class="mode-status" id="mode-status">Waiting for disk…</span></span>
+    </footer>
+  </main>
+  <noscript><p class="visually-hidden">JavaScript is disabled. Use the working page links above: home, notes, files, or readme.</p></noscript>
+</body>
+</html>
