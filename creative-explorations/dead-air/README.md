@@ -8,7 +8,7 @@ Run `npm start`, then open `http://127.0.0.1:4178/off-air/404` to see the real 4
 
 ## Deploying this entry to Netlify
 
-The repository contains a Netlify `_redirects` file. Configure the deploy from this directory (`final-entries/creative-explorations/dead-air`) with no build command and `.` as the publish directory. This publishes the static pages, `favicon.svg`, and the real 404 fallback. The Node server is only for local development; Netlify uses the static files and `_redirects`.
+The repository contains a Netlify `_redirects` file. Configure a Netlify deploy from this directory (`creative-explorations/dead-air`) with no build command and `.` as the publish directory. This publishes the static pages, both favicon files, and the real 404 fallback. The Node server is only for local development; Netlify uses the static files and `_redirects`.
 
 After deploying, check both missing paths and key assets on the deployed hostname:
 
